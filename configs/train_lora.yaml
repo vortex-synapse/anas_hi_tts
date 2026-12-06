@@ -1,0 +1,82 @@
+# LoRA Fine-Tuning Configuration for ai4bharat/IndicF5 (Hindi / Hinglish TTS)
+# Includes the `kaggle_t4_p100` cloud-GPU profile for free Kaggle/Colab GPUs.
+
+active_profile: "kaggle_t4_p100"
+
+model:
+  base_model: "ai4bharat/IndicF5"
+  trust_remote_code: true
+  method: "lora" # "lora" (frozen fp16 backbone) or "qlora" (4-bit NF4 when bitsandbytes is installed)
+  sample_rate: 24000
+  n_fft: 1024
+  hop_length: 256
+  n_mels: 100
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: "none"
+  target_modules:
+    - "to_q"
+    - "to_k"
+    - "to_v"
+    - "to_out.0"
+    - "to_out"
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "out_proj"
+    - "proj_out"
+
+data:
+  train_manifest: "data/manifests/train.jsonl"
+  val_manifest: "data/manifests/val.jsonl"
+  max_duration_sec: 15.0
+  num_workers: 2
+  # Measure token/duration length strictly in Unicode characters, never UTF-8 bytes
+  # (Devanagari characters are 3 UTF-8 bytes each, preventing 3x duration inflation).
+  use_char_length_for_duration: true
+
+training:
+  save_dir: "checkpoints/indicf5_hinglish_lora"
+  output_dir: "checkpoints/indicf5_hinglish_lora"
+  precision: "fp16" # T4 / P100 safe; set "bf16" on A100/L4
+  bf16: false
+  fp16_fallback_on_legacy_gpu: true
+  gradient_checkpointing: true
+  batch_size: 2
+  grad_accum: 8
+  learning_rate: 5.0e-5
+  lr: 5.0e-5
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  lr_scheduler: "cosine"
+  warmup_ratio: 0.05
+  epochs: 20
+  num_epochs: 20
+  max_steps: -1
+  save_steps: 500
+  eval_steps: 250
+  logging_steps: 10
+  early_stopping_patience: 4
+  early_stopping_min_delta: 0.001
+  save_best_only: true
+  seed: 42
+
+profiles:
+  kaggle_t4_p100:
+    base_model: "ai4bharat/IndicF5"
+    method: "lora"
+    lora_r: 16
+    lora_alpha: 32
+    lora_dropout: 0.05
+    learning_rate: 5.0e-5
+    epochs: 20
+    precision: "fp16"
+    gradient_checkpointing: true
+    batch_size: 2
+    grad_accum: 8
+    save_dir: "checkpoints/indicf5_hinglish_lora"
+    early_stopping_patience: 4
+    save_best_only: true

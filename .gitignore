@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+checkpoints/
+eval_results/
+data/processed/*
+data/raw/smoke_test/
+data/raw/openslr104/
+data/.downloads/
+eval_audio/
+*.zip
+data/manifests/*.jsonl
+!data/manifests/.gitkeep
+!data/raw/.gitkeep
+!data/processed/*.gitkeep

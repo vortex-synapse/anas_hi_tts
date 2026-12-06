@@ -1,0 +1,182 @@
+[
+  {
+    "id": "vl_01",
+    "category": "vowel_length",
+    "text": "दिन भर काम करने के बाद भी दीन लोगों की मदद करनी चाहिए।",
+    "focus": "दिन vs दीन (ि vs ी)"
+  },
+  {
+    "id": "vl_02",
+    "category": "vowel_length",
+    "text": "Din aur deen ka fark samajhna har kisi ke bas ki baat nahi.",
+    "focus": "din vs deen Romanized vowel length"
+  },
+  {
+    "id": "vl_03",
+    "category": "vowel_length",
+    "text": "Pul ke paas wala swimming pool aaj subah se band hai.",
+    "focus": "pul vs pool (ु vs ू)"
+  },
+  {
+    "id": "vl_04",
+    "category": "vowel_length",
+    "text": "Kam waqt mein zyada kaam karne ka pressure har team pe hai.",
+    "focus": "kam vs kaam (अ vs आ)"
+  },
+  {
+    "id": "vl_05",
+    "category": "vowel_length",
+    "text": "पिता ने कहा कि पीता हुआ दूध और जीता हुआ मैच याद रहता है।",
+    "focus": "पिता vs पीता (ि vs ी)"
+  },
+  {
+    "id": "vl_06",
+    "category": "vowel_length",
+    "text": "Suna hai ki soona ghar ab phir se khushiyon se bhar gaya hai.",
+    "focus": "suna vs soona (ु vs ू)"
+  },
+  {
+    "id": "sh_01",
+    "category": "schwa_halant",
+    "text": "Kismat aur shakti ke bina itna bada sankat paar nahi hota.",
+    "focus": "किस्मत, शक्ति consonant conjuncts"
+  },
+  {
+    "id": "sh_02",
+    "category": "schwa_halant",
+    "text": "Dost ki dosti aur waqt ki keemat mushkil dinon mein samajh aati hai.",
+    "focus": "दोस्त, दोस्ती, वक़्त halant clusters"
+  },
+  {
+    "id": "sh_03",
+    "category": "schwa_halant",
+    "text": "नमस्ते सर, प्रश्न पत्र और उत्तर पुस्तिका टेबल पर रखी है।",
+    "focus": "प्रश्न, पत्र, पुस्तिका conjuncts"
+  },
+  {
+    "id": "sh_04",
+    "category": "schwa_halant",
+    "text": "Pyaar aur vishwas ke saath har mushkil rasta aasaan lagta hai.",
+    "focus": "प्यार initial cluster + medial schwa deletion"
+  },
+  {
+    "id": "sh_05",
+    "category": "schwa_halant",
+    "text": "Dhadkan tez thi kyunki flight miss hone ka khatra sir pe tha.",
+    "focus": "धड़कन schwa elision + फ़्लाइट onset cluster"
+  },
+  {
+    "id": "sh_06",
+    "category": "schwa_halant",
+    "text": "स्वप्न और सत्य के बीच की रेखा अक्सर धुंधली पड़ जाती है।",
+    "focus": "स्वप्न, सत्य halant ligatures"
+  },
+  {
+    "id": "nk_01",
+    "category": "nukta",
+    "text": "Zara saaf faisla lo, waqt aur qismat baar baar mauka nahi dete.",
+    "focus": "ज़रा, साफ़, फ़ैसला, वक़्त, क़िस्मत"
+  },
+  {
+    "id": "nk_02",
+    "category": "nukta",
+    "text": "Baaz ki nazar aur raaz ki baat har kisi ko samajh nahi aati.",
+    "focus": "बाज़, नज़र, राज़ nukta ज/ज़"
+  },
+  {
+    "id": "nk_03",
+    "category": "nukta",
+    "text": "ख़बर मिली है कि दफ़्तर के काग़ज़ और फ़ाइल आज ही वेरिफाई होंगे।",
+    "focus": "ख़बर, दफ़्तर, काग़ज़, फ़ाइल"
+  },
+  {
+    "id": "nk_04",
+    "category": "nukta",
+    "text": "Maaf karna yaar, traffic ki wajah se farq pad gaya aur main late ho gaya.",
+    "focus": "माफ़, ट्रैफ़िक, फ़र्क़"
+  },
+  {
+    "id": "nk_05",
+    "category": "nukta",
+    "text": "तेज़ रफ़्तार गाड़ी में बैठकर सड़क का सफ़र काफ़ी मज़ेदार था।",
+    "focus": "तेज़, रफ़्तार, सड़क, सफ़र, काफ़ी, मज़ेदार"
+  },
+  {
+    "id": "nk_06",
+    "category": "nukta",
+    "text": "Qalam ki taqat aur zameen ki haqeeqat kabhi chhup nahi sakti.",
+    "focus": "क़लम, ताक़त, ज़मीन, हक़ीक़त"
+  },
+  {
+    "id": "as_01",
+    "category": "aspiration",
+    "text": "Kaal aur khaal ke beech ka antar taal aur thaal se samjho.",
+    "focus": "क/ख and त/थ aspiration contrast"
+  },
+  {
+    "id": "as_02",
+    "category": "aspiration",
+    "text": "Pal bhar mein phal mil jaaye, aisa har baar nahi hota.",
+    "focus": "प/फ aspiration contrast"
+  },
+  {
+    "id": "as_03",
+    "category": "aspiration",
+    "text": "घर के बाहर खड़ी भीड़ देखकर धड़कन और घबराहट बढ़ गई।",
+    "focus": "घ, ख, भ, ढ, ध voiced/unvoiced aspiration"
+  },
+  {
+    "id": "as_04",
+    "category": "aspiration",
+    "text": "Chhat par baithkar chhoti si chai aur pakode khane ka maza alag hai.",
+    "focus": "छ, ठ, च, ख aspiration"
+  },
+  {
+    "id": "as_05",
+    "category": "aspiration",
+    "text": "धन और दान दोनों का सही संतुलन ज़िंदगी को स्थिर रखता है।",
+    "focus": "ध/द and थ aspiration"
+  },
+  {
+    "id": "as_06",
+    "category": "aspiration",
+    "text": "ठंडा पानी और भारी थैली लेकर वह सीढ़ियां चढ़ रहा था।",
+    "focus": "ठ, भ, थ, ढ़, थ"
+  },
+  {
+    "id": "cs_01",
+    "category": "code_switching",
+    "text": "Boss को बता देना kal मैं leave पर रहूँगा because मेरी flight सुबह 6:30 AM की है.",
+    "focus": "Rapid Hindi-English switching + time"
+  },
+  {
+    "id": "cs_02",
+    "category": "code_switching",
+    "text": "Client meeting reschedule हो गयी है, please updated deck WhatsApp pe share कर दो!",
+    "focus": "Office English + Hindi auxiliaries"
+  },
+  {
+    "id": "cs_03",
+    "category": "code_switching",
+    "text": "Mera ₹1,250 वाला UPI payment fail हो गया, bank server में शायद कोई issue है.",
+    "focus": "Currency + acronyms + Hinglish"
+  },
+  {
+    "id": "cs_04",
+    "category": "code_switching",
+    "text": "Yaar, laptop की battery सिर्फ़ 15% बची है और charger भी office में छूट गया...",
+    "focus": "Mixed script + percentage + ellipsis"
+  },
+  {
+    "id": "cs_05",
+    "category": "code_switching",
+    "text": "Dr. Sharma ने बोला है कि 10-15 mins का daily walk health के लिए बहुत ज़रूरी है.",
+    "focus": "Abbreviation + range + mixed script"
+  },
+  {
+    "id": "cs_06",
+    "category": "code_switching",
+    "text": "Actually deadline कल शाम की है, इसलिए aaj रात तक final report upload करनी पड़ेगी!",
+    "focus": "Code-switching cadence"
+  }
+]
